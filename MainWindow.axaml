@@ -1,0 +1,17 @@
+<!-- File: Views/MainWindow.axaml -->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="LabCalculatorApp.MainWindow"
+        Title="Lab Calculator (Варіант 47)" Width="640" Height="240">
+  <StackPanel Margin="12">
+    <TextBlock Text="Введіть вираз (напр., mmax(1,2,3) = 3):" />
+    <TextBox Name="InputBox" MinHeight="30" Margin="0,6,0,6" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" Spacing="8">
+      <Button Name="EvalButton" Content="Оцінити" Width="100" />
+      <Button Name="ClearButton" Content="Очистити" Width="100" />
+    </StackPanel>
+    <TextBlock Text="Результат:" Margin="0,10,0,0" />
+    <TextBlock Name="ResultBlock" Text="(натисніть 'Оцінити')" FontWeight="Bold" FontSize="16"/>
+  </StackPanel>
+</Window>
+
